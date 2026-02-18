@@ -22,10 +22,23 @@ function login(e){
     let email = emailElem.value;
     let password = passwordElem.value;
 
+    let emailPattern=/^[a-z0-9.]{2,20}@[a-z]{2,20}.[a-z]{1,20}$/;
+    let passwordPattern=/^(?=.*[a-z])(?=.*[0-9])(?=.*[A-Z])(?=.*[\W]).{8,16}$/
+    if(!emailPattern.test(email))
+{
+        alert("Invalid email Pattern");
+        return;
+    }
+    if(!passwordPattern.test(password)){
+        alert("invalid password, must be atleast 8-16 characters ");
+        return;
+    }
     if(email=="" || password==""){
         alert("Please fill the details");
         return;
     }
+
+    
 
     alert("Login success!!!");
     console.log("Login Data:", email, password);
@@ -51,6 +64,31 @@ function reg(e){
     let email = emailElem.value;
     let password = passwordElem.value;
     let confirmPassword = confirmPasswordElem.value;  
+
+    let namepattern=/^[a-zA-Z]{3,50}$/;
+    let numberPattern=/^[6789][0-9]{9}$/
+    let emailPattern=/^[a-z0-9.]{3,20}@[a-z]{2,20}.[a-z]{2,10}$/
+    let passwordPattern=/^(?=.*[A-z])(?=.*[a-z])(?=.*[0-9])(?=.*[\W]).{8,16}$/
+
+    if(!namepattern.test(name)){
+        alert("Invalid name format");
+        return;
+    }
+
+    if(!numberPattern.test(number)){
+        alert("Invalid Number format");
+        return;
+    }
+
+     if(!emailPattern.test(email))
+{
+        alert("Invalid email Pattern");
+        return;
+    }
+    if(!passwordPattern.test(password)){
+        alert("invalid password, must be atleast 8-16 characters ");
+        return;
+    }
 
     if(name=="" || number=="" || email=="" || password=="" || confirmPassword==""){
         alert("Please fill all the details");
