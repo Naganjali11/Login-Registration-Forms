@@ -71,7 +71,7 @@ function reg(e){
     let passwordPattern=/^(?=.*[A-z])(?=.*[a-z])(?=.*[0-9])(?=.*[\W]).{8,16}$/
 
     if(!namepattern.test(name)){
-        alert("Invalid name format");
+        alert("Invalid Name format");
         return;
     }
 
