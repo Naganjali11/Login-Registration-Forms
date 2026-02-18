@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+</head>
+
+<body>
+    
+    <form onsubmit="login(event);" name="loginForm">
+        <h2>Login</h2>
+        <label>Email id:</label>
+        <input type="email" name="email" required><br><br>
+        <label>Password:</label>
+        <input type="password" name="password" required><br><br>
+        <input type="submit" value="Login"><br><br>
+        <label>
+            Don't have an account? Register here
+        </label>
+        <input type="button" value="Register" onclick="showRegister()">
+    </form>
+
+
+    <form onsubmit="reg(event);" name="registerForm" style="display: none;">
+        <h2> Register</h2>
+        <label>Name :</label>
+        <input type="text" name="name" required> <br><br>
+        <label>Mobile No :</label>
+        <input type="number" name="number" required> <br><br>
+        <label>Email :</label>
+        <input type="email" name="email" required> <br><br>
+        <label>Password :</label>
+        <input type="password" name="password"required> <br><br>
+        <label>Confirm Password :</label>
+        <input type="password" name="confirmPassword"required> <br><br>
+        <input type="submit" value="Register">
+        <input type="button" value="Back to Login" onclick="showLogin()">
+    </form>
+    <script src="./script.js"></script>
+</body>
+
+</html>
